@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pymongo
+motor
+celery
+redis
+python-dotenv
+google-generativeai
+feedparser
+beautifulsoup4
